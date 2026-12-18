@@ -60,6 +60,13 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
     the lenders already used (shared + solo loans, e.g. Tito’s Maribank) plus
     "✏️ Somewhere else…", which adds a new one. Payments group by that send-to
     account with the 📷 QR button.
+- Loan down payment and plan (add and edit forms, solo and Shared): "Down payment
+  (₱, optional)" becomes its own payment on the purchase date (pay.dp, id lid+900,
+  "<name> (down payment)"), ticked like the others. The rest is split by the plan:
+  1/6/12/24 months, "📅 I choose the number of months" (monthly = rest ÷ months) or
+  "💵 I choose the monthly amount" (months = rest ÷ amount, last one smaller; l.pm).
+  Stored as l.dp / l.pm. A live line under the form shows the result. Loan rows read
+  "💵 ₱5,000 down · Monthly Jan – Jun 2027".
 - QR codes for accounts that are neither Fhaye’s nor Mae’s (lenders) are uploaded
   in Shared → Loans ("📷 QR codes for other accounts") and stored in the shared doc.
 - "Already paid until <month>" / "already paid my share in full" (shared loans: your
