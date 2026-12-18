@@ -99,7 +99,10 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Expenses (balance kept). Typed numbers are kept when adding/removing.
 - What if (Expenses → What if, Savings → What if, Future → What if, and Shared's):
   the purchase list is saved in the doc (S.simL / S.swl / S.fwl) and stays after a
-  refresh until removed; every item has Edit and ✕. Money left (allLeft) counts
+  refresh until removed; every item has Edit and ✕. Expenses → What if (solo and
+  Shared, per person) starts from the Expenses Overview "Left" (calc(m).l, budget
+  with carry over), so "before" always matches Expenses → Overview; purchases are
+  added to that month's spending (calc(m,X)). Future → What if: Money left (allLeft) counts
   everything: starting balances (+ corrections), all income, expenses (shared,
   subscriptions, installments, Borrowed), savings allocations and family, carried
   month to month. Savings What if follows every planned goal change (fwDelta).
