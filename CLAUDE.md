@@ -99,7 +99,10 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Expenses (balance kept). Typed numbers are kept when adding/removing.
 - What if (Expenses → What if, Savings → What if, Future → What if, and Shared's):
   the purchase list is saved in the doc (S.simL / S.swl / S.fwl) and stays after a
-  refresh until removed; every item has Edit and ✕. Money left (allLeft) counts
+  refresh until removed; every item has Edit and ✕. Expenses → What if (solo and
+  Shared, per person) starts from the Expenses Overview "Left" (calc(m).l, budget
+  with carry over), so "before" always matches Expenses → Overview; purchases are
+  added to that month's spending (calc(m,X)). Future → What if: Money left (allLeft) counts
   everything: starting balances (+ corrections), all income, expenses (shared,
   subscriptions, installments, Borrowed), savings allocations and family, carried
   month to month. Savings What if follows every planned goal change (fwDelta).
@@ -130,6 +133,11 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
 - Solo Savings "In savings" tile subtitle: "In savings · ₱X incl. shared" (own savings +
   your part of shared goals, shGoals().mine). Accounts → Savings row: "GoTyme · ₱X with
   your shared part (₱Y)". Only when there are shared goals.
+- A goal's "+₱X this month/period" is gNetR(range, goal) everywhere (Dashboard →
+  Savings, Savings → Overview goal rows, the goal's own tab): exactly what moves
+  bal() in that range (ticked allocations per account, deposits/withdrawals without
+  starting balances, Borrowed/lent, paid gifts, shared loans from the goal, ticked
+  loan payments except "already paid until" and card-paid ones). Balances are bal().
 - Solo Savings → Overview "💞 Shared savings" rows: "You +₱X · Shared +₱Y this month"
   (your own deposits this month, no starting balances · the goal's change this month).
   Never the all-time "Your part".
@@ -137,6 +145,13 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Mae +₱Y this month/this period" (each person's deposits in the period, no starting
   balances), never all-time parts. Shared Dashboard → Expenses rows: subtitle is only
   "Fhaye ₱X · Mae ₱Y" (item names live in the Items dropdown).
+- Shared Dashboard → Expenses rows and Shared Expenses → "By type" rows (shWrap) turn
+  green ("✓ All paid") once every item in them is ticked by everyone who owes;
+  paid items inside the Items dropdown are green/struck too.
+- Solo Bills "💞 Shared on Shopee PayLater" only lists items where you have a share;
+  hidden when you pay nothing (those show in "<other> pays you").
+- Solo Loan → "💞 Shared loans · your pending share" keeps the month's payments after
+  they're ticked (green "✓ Paid", like solo loans in "Due in <month>").
 - No "Send payments to… (not set)" option. Accounts have no "built-in" tag.
 - A credit card marked "subscriptions" (Maya Black) is charged in the month of the
   subscription (no statement shift), so it shows in that month everywhere.
