@@ -133,6 +133,11 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
 - Solo Savings "In savings" tile subtitle: "In savings · ₱X incl. shared" (own savings +
   your part of shared goals, shGoals().mine). Accounts → Savings row: "GoTyme · ₱X with
   your shared part (₱Y)". Only when there are shared goals.
+- A goal's "+₱X this month/period" is gNetR(range, goal) everywhere (Dashboard →
+  Savings, Savings → Overview goal rows, the goal's own tab): exactly what moves
+  bal() in that range (ticked allocations per account, deposits/withdrawals without
+  starting balances, Borrowed/lent, paid gifts, shared loans from the goal, ticked
+  loan payments except "already paid until" and card-paid ones). Balances are bal().
 - Solo Savings → Overview "💞 Shared savings" rows: "You +₱X · Shared +₱Y this month"
   (your own deposits this month, no starting balances · the goal's change this month).
   Never the all-time "Your part".
