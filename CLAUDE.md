@@ -145,6 +145,13 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Mae +₱Y this month/this period" (each person's deposits in the period, no starting
   balances), never all-time parts. Shared Dashboard → Expenses rows: subtitle is only
   "Fhaye ₱X · Mae ₱Y" (item names live in the Items dropdown).
+- Shared Dashboard → Expenses rows and Shared Expenses → "By type" rows (shWrap) turn
+  green ("✓ All paid") once every item in them is ticked by everyone who owes;
+  paid items inside the Items dropdown are green/struck too.
+- Solo Bills "💞 Shared on Shopee PayLater" only lists items where you have a share;
+  hidden when you pay nothing (those show in "<other> pays you").
+- Solo Loan → "💞 Shared loans · your pending share" keeps the month's payments after
+  they're ticked (green "✓ Paid", like solo loans in "Due in <month>").
 - No "Send payments to… (not set)" option. Accounts have no "built-in" tag.
 - A credit card marked "subscriptions" (Maya Black) is charged in the month of the
   subscription (no statement shift), so it shows in that month everywhere.
