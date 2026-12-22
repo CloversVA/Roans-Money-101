@@ -139,6 +139,9 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   ticks to Tonik so past shared deposits stay; seeds converted by tkLines). Texts say
   "kept in Tonik"; Accounts → Savings: "with your shared part (₱Y in Tonik)"; Shared
   Savings shows "🏦 Shared savings are kept in Tonik."
+- Pay allocation per account (Transactions → Income): an account with only one line
+  (one goal/purpose, e.g. Tonik → House, MariBank → Expenses) shows only "Allocated"
+  (no "Transferred"). GoTyme with several goals keeps Transferred + the goals dropdown.
 - Travel savings kept in BPI (e.g. for a visa's average daily balance): an allocation
   line with the account "BPI" and a goal (e.g. Travel) stays in BPI. It counts in the
   goal (bal) but never lowers the BPI balance (incBal skips BPI lines) and isn't counted
