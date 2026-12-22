@@ -139,6 +139,12 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   ticks to Tonik so past shared deposits stay; seeds converted by tkLines). Texts say
   "kept in Tonik"; Accounts → Savings: "with your shared part (₱Y in Tonik)"; Shared
   Savings shows "🏦 Shared savings are kept in Tonik."
+- Travel savings kept in BPI (e.g. for a visa's average daily balance): an allocation
+  line with the account "BPI" and a goal (e.g. Travel) stays in BPI. It counts in the
+  goal (bal) but never lowers the BPI balance (incBal skips BPI lines) and isn't counted
+  as GoTyme money (gtBal − bpiSvT). Shown as "🧳 Includes ₱X Travel savings kept in
+  BPI" (Accounts → Income), "🧳 Not counted here: …" (Accounts → Savings) and
+  "🧳 ₱X of this is kept in BPI" on the goal's tab (bpiSv).
 - Shared goals: starting balance per person (Add goal and Edit goal: Fhaye’s /
   Mae’s), saved as one o:1 entry by "each" with sp [F,M] (setStartSh). Old ones
   without an owner count half each.
