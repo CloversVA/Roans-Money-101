@@ -134,6 +134,11 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
 - Shared Dashboard → Expenses rows and Shared Expenses → "By type" rows have an Items
   dropdown (shWrap, each item with date and "⏳ Fhaye ₱X") like solo's
   "By account".
+- Shared savings are kept in Tonik (SHACC). Allocation lines to shared goals use the
+  account "Tonik" (one-time move from GoTyme, S.tonik1, copying each pay's GoTyme
+  ticks to Tonik so past shared deposits stay; seeds converted by tkLines). Texts say
+  "kept in Tonik"; Accounts → Savings: "with your shared part (₱Y in Tonik)"; Shared
+  Savings shows "🏦 Shared savings are kept in Tonik."
 - Shared goals: starting balance per person (Add goal and Edit goal: Fhaye’s /
   Mae’s), saved as one o:1 entry by "each" with sp [F,M] (setStartSh). Old ones
   without an owner count half each.
