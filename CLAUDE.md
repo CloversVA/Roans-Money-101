@@ -144,7 +144,7 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   (no "Transferred"). GoTyme with several goals keeps Transferred + the goals dropdown.
 - Travel savings kept in BPI (e.g. for a visa's average daily balance): an allocation
   line with the account "BPI" and a goal (e.g. Travel) stays in BPI. It counts in the
-  goal (bal) but never lowers the BPI balance (incBal skips BPI lines) and isn't counted
+  goal (bal) but never lowers the BPI balance (incBal skips only BPI lines into a goal; BPI lines to Expenses, Family, etc. still leave BPI as before) and isn't counted
   as GoTyme money (gtBal − bpiSvT). Shown as "🧳 Includes ₱X Travel savings kept in
   BPI" (Accounts → Income), "🧳 Not counted here: …" (Accounts → Savings) and
   "🧳 ₱X of this is kept in BPI" on the goal's tab (bpiSv).
