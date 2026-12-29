@@ -148,6 +148,14 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   as GoTyme money (gtBal − bpiSvT). Shown as "🧳 Includes ₱X Travel savings kept in
   BPI" (Accounts → Income), "🧳 Not counted here: …" (Accounts → Savings) and
   "🧳 ₱X of this is kept in BPI" on the goal's tab (bpiSv).
+- Fhaye only: extra salary (above a pay's plan) goes to GoTyme and becomes Buffer
+  savings (bufX: counted in bal0, svNet, gNetR, srows; not also a GoTyme "Extra salary"
+  set-aside). Default S.exDef = "GoTyme" (one-time, S.m9); options read
+  "GoTyme → 🫧 Buffer savings". Books/Library savings lines use MariBank (S.m9, seeds).
+  In Fhaye's profile, goal lines kept in an expenses account (MariBank) are savings: not
+  in that account's Expenses balance (acBal), listed as "📚 Not counted here …" in
+  Accounts → Expenses. Any goal money kept outside GoTyme (BPI, MariBank) is taken out
+  of the GoTyme balance (offGt) and noted on the goal's tab ("kept in MariBank").
 - Shared goals: starting balance per person (Add goal and Edit goal: Fhaye’s /
   Mae’s), saved as one o:1 entry by "each" with sp [F,M] (setStartSh). Old ones
   without an owner count half each.
