@@ -20,10 +20,14 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
     never on the group card, even for a single item, in every list (solo, pays you,
     Shared Who owes who). Card bills (Maya, Shopee PayLater) are paid as one bill:
     group tick only.
-  - Count later months when the user views them. Every list ("<other> pays you",
-    Shared "Fhaye → Mae" / "Mae → Fhaye") shows only items dated in the viewed
-    period; never carry earlier unpaid months into a later month's list (that
-    made monthly subscriptions look doubled). Totals like "owes you" stay running.
+  - Count later months when the user views them. Every list shows the items dated in
+    the viewed period PLUS anything still unpaid from earlier months (owner's later
+    request: carry unpaid over). Monthly views only (cryOn), from START on. Carried
+    items and cards are marked in red "From Nov · unpaid" (cryTag) so they don't look
+    like this month's; paid and "already paid until" items never carry. Applies to
+    payCards (own card bills per unpaid month, Borrowed paybacks, loans), shDue
+    (your shared shares), "<other> pays you", and Shared Who owes who (owList).
+    Totals like "owes you" stay running; "Still to pay" includes carried items.
     Never add a "<other> will pay you · coming up" card (the owner rejected it).
   - Show the "📷 QR" button on every send-to group whose account has a saved QR
     (match names loosely: apostrophes, spaces, case).
