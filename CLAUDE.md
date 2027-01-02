@@ -53,9 +53,10 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
 - Subscriptions have no "Skip months" option (owner removed it); old skipped months
   (s[4]) are ignored and count again. Only "Stop from <month>" / "Resume" stays (s[5]).
 - Categories: every expense type keeps the category picked when adding (cash/debit,
-  credit card, subscriptions s[10], Shopee PayLater x.cat, Borrowed), and every edit form
-  has a Category (catSel): spends, subscriptions, PayLater plans (all months) and single
-  PayLater items, Borrowed. Old ones without one fall back to Subscription / Shopping.
+  credit card, Shopee PayLater x.cat, Borrowed), and every edit form has a Category
+  (catSel): spends, PayLater plans (all months) and single PayLater items, Borrowed.
+  Subscriptions are always the "Subscription" category (owner's later request): no
+  Category box when adding or editing one. Old PayLater without one fall back to Shopping.
 - Installments: Edit and Delete only on the plan (main transaction). Monthly rows
   only get Open (in Transactions: "View plan").
 - Shared savings never create a payment or anything owed (including starting
