@@ -204,6 +204,12 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   words → pages at S.rdW words a page (default 300) and use the same page rules.
   A live line under the form (rdHint) shows "📝 92,000 words ≈ 307 pages → ₱100" while
   typing; the box's placeholder reads "Word count (from AO3)" for fanfics.
+  Comics: "🎨 Manhwa / Manga / Manhua (chapters)" with which kind (b.ct), From chapter
+  and To chapter (b.ch, b.chs); chapters → pages at S.rdC pages a chapter (default 20,
+  in Reward rules). For a title already logged, From chapter fills in last + 1 (rdLast,
+  same title any case; the first spelling is reused). "✅ Finished the series" (b.fin).
+  The tally adds "🎨 Comic series · N chapters · ₱X". The last chosen type stays
+  selected after logging (rdKL). Reading messages show above the form, then clear.
   "🔁 This is a re-read" gives S.rdRe % of the reward (default 50); the same title can
   be logged again for each re-read. Optional monthly cap S.rdCap (₱, empty = none):
   a log that goes over it saves only what's left, or ₱0 ("🧢 Over this month’s cap";
