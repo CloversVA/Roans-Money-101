@@ -235,8 +235,11 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   in ⚙️ Reward rules → 🎬 Watching (lengths editable). Logs store b.hrs (and b.mins).
   Owner's reading rules (Option A, set once by S.rd5): up to 200 ₱50 · 201–400 ₱140 ·
   401–600 ₱230 · 601–800 ₱320 · 801–1000 ₱410 · over 1000 ₱500; NO reading cap
-  (owner: "no capping"; S.rdCap 0). The ⚙️ Reward rules box
-  sits between Edit goal and "Done saving for this?" at the bottom of the goal's tab.
+  (owner: "no capping"). Caps are removed PERMANENTLY: no cap boxes, rdCap()/wtCap()
+  always 0 (S.rd7 clears old S.rdCap/S.wtCap). The ⚙️ Reward rules sit INSIDE the Edit
+  goal form (no separate dropdown, no "Save rules" button): above "Save changes", which
+  saves the goal and the rules (eg → rdRead). Add/✕ buttons and "🔄 Use these rules on
+  everything already logged" stay in it.
   Also: 300 words/page, 8 pages/chapter, re-reads 50%, no reading
   cap; re-watches 25%, NO watching cap (owner removed it; S.rd6 sets S.wtCap 0). Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
   Re-watches; the heading reads "📚 Reading & watching · <year>".
