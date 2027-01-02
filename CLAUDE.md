@@ -267,8 +267,8 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   finished; amount worked out again, a ticked one stays ticked and moves the new amount)
   and Delete (asks to confirm; goes to Recently deleted as kind "rd").
   Edit also has Type (re_k: switch book/fanfic/comic/movie/show; the form redraws for
-  it, rdEK), "Rename every log of this title" (fanfics, comics, shows) and Amount (₱,
-  own amount b.ovr; empty = from the rules). ⚙️ Reward rules has "🔄 Use these rules
+  it, rdEK), "Rename every log of this title" (fanfics, comics, shows). No Amount box (owner
+  removed it): saving an edit works the amount out from the rules and drops any old b.ovr. ⚙️ Reward rules has "🔄 Use these rules
   on everything already logged" (rdRecalc, asks to confirm, saves the typed rules
   first; skips own amounts; ticked logs stay ticked with their original move date,
   rdPd/rdSet(b,on,dt)). Rule messages show inside the rules box (rdRN).
@@ -398,7 +398,10 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   ⚙️ Reward rules." No "What you finish in <year> goes here" line. "📅 Duplicate for <next
   year>" is a row AFTER "Done saving for this?" (Complete goal), shown until next year's goal
   exists. Tally tiles flow (rdsum, auto-fill 150px; tiles at 0 are hidden; Saved is a full
-  row). The log form (rdf) is 2 columns on phones and 3 on iPad (≥700px), Title full width.
+  row). The log form (rdf) is 2 columns on phones and 3 on iPad (≥700px), rows by CSS
+  order: Reading/Watching + Type (+ kind/status) → Title (full width) → the number boxes
+  (pages/words/from–to/minutes) BESIDE the date → hint, ticks, button. Placeholders short
+  ("Minutes today", "Minutes (usual 120)").
   Default type names (RDKD, owner's): 📖 Novel · 📝 Fanfic · 🎨 Comics · 🎬 Movie · 📺 Series
   · 📱 Others (short videos).
 - Trial site: trial.html is made from index.html by `python3 make-trial.py` (no Firebase,
