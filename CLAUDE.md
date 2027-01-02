@@ -58,6 +58,11 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Edit has "Purchase date"; changing it moves the first due date.
 - Shopee PayLater lists put the most recently added first (by id = when added): Expenses →
   Bills plans (plGroups) and the PayLater bill's Items in Payments (payCards).
+- A PayLater month counts as paid (plPd) when its bill month is ticked (S.paid
+  "<month>|Shopee PayLater"), its item is ticked (S.cpi), or in Shared when everyone who
+  owes ticked it. Fully paid plans disappear from Expenses → Bills (owner: "just let them
+  disappear like on dashboard payments", no Completed section); unticking brings them
+  back. "₱X in installments" and "Next due" count unpaid months only.
 - Subscriptions have no "Skip months" option (owner removed it); old skipped months
   (s[4]) are ignored and count again. Only "Stop from <month>" / "Resume" stays (s[5]).
 - Categories: every expense type keeps the category picked when adding (cash/debit,
