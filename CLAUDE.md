@@ -193,8 +193,17 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   in that account's Expenses balance (acBal), listed as "📚 Not counted here …" in
   Accounts → Expenses. Any goal money kept outside GoTyme (BPI, MariBank) is taken out
   of the GoTyme balance (offGt) and noted on the goal's tab ("kept in MariBank").
-- Fhaye only: reading goal. A savings goal "Christmas book haul" (g.rd, made once by
-  S.rd1) for end-of-year book shopping, kept in Tonik. On its goal tab, "📚 Reading · <year>"
+- Fhaye only: reading goal. A savings goal "<year> End of Year Book Haul" (year FIRST,
+  owner's naming; g.rd, g.yr; made once by S.rd1; old ones get a year once, S.rd3,
+  renamed once, S.rd4) for end-of-year book shopping,
+  kept in Tonik. One goal per year: "📅 Duplicate for <next year>" on its tab makes the
+  next year's goal (same base name, same rules). Each log goes to the goal of its
+  date's year (rdGoalFor: latest goal with yr ≤ that year); Payments shows one "📚 Tonik"
+  card per goal; each goal's tab lists only its own logs ("Other years" lists the rest);
+  offGt takes every reading goal out of GoTyme. Once a year is over AND the next year's goal exists,
+  that year's goal is completed automatically (rdAuto in render, done = Dec 31 of its
+  year) and moves to Savings → Completed goals; Reopen sets g.rdKeep so it stays open. Date code in fix() must not use td
+  (not set yet); use new Date(). On its goal tab, "📚 Reading · <year>"
   tallies books, pages and money saved per year (no target) and has "📖 Finished it"
   (title, pages, date → S.books). Reward by page rules (S.rdR, default ≤500 ₱100, over
   500 ₱200): "⚙️ Reward rules" dropdown lists "Up to N pages → ₱X" rows plus a final
@@ -218,9 +227,17 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Watching (same goal, same Payments card "Reading & watching reward"): "🎬 Movie" (one
   amount, S.wtM default ₱50) and "📺 Series / Anime / K-drama (episodes)" (kind b.ct,
   From/To episode like comic chapters, next episode filled in per title, "✅ Finished
-  the show"). Episode rules S.wtR (default up to 8 → ₱50, over → ₱100), re-watch %
-  S.wtRe (default 50) and a watching monthly cap S.wtCap, separate from reading, all in
-  ⚙️ Reward rules → 🎬 Watching. Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
+  the show"). Watching counts by TIME (owner's choice): hours = episodes × usual
+  episode length of its kind (WTK: Anime 24, Donghua 20, C-drama 45, K-drama 65, Disney
+  22, Cartoon 22, Series 45, Other 40 min; S.wtL) or a movie's minutes (optional, usual
+  S.wtMl 120). Hour rules S.wtH (up to 2.5 hrs ₱30 · 2.5–6 ₱45 · 6–12 ₱60 · over 12
+  ₱90), re-watch % S.wtRe and a watching monthly cap S.wtCap, separate from reading, all
+  in ⚙️ Reward rules → 🎬 Watching (lengths editable). Logs store b.hrs (and b.mins).
+  Owner's reading rules (S.rd2, updated once by S.rd4): up to 200 ₱50 · 201–400 ₱100 ·
+  401–600 ₱150 · 601–800 ₱200 · 801–1000 ₱250 · over 1000 ₱500. The ⚙️ Reward rules box
+  sits between Edit goal and "Done saving for this?" at the bottom of the goal's tab.
+  Also: 300 words/page, 8 pages/chapter, re-reads 50%, reading
+  cap ₱1,000; re-watches 25%, watching cap ₱300. Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
   Re-watches; the heading reads "📚 Reading & watching · <year>".
   The list is split into sections (rdSections): 📖 Books, 📝 Fanfics, 🎨 Manhwa / Manga
   / Manhua, 🎬 Movies, 📺 Shows, each with its ₱ total. Fanfics, comics and shows group
