@@ -238,7 +238,7 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   (owner: "no capping"; S.rdCap 0). The ⚙️ Reward rules box
   sits between Edit goal and "Done saving for this?" at the bottom of the goal's tab.
   Also: 300 words/page, 8 pages/chapter, re-reads 50%, no reading
-  cap; re-watches 25%, watching cap ₱300. Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
+  cap; re-watches 25%, NO watching cap (owner removed it; S.rd6 sets S.wtCap 0). Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
   Re-watches; the heading reads "📚 Reading & watching · <year>".
   The list is split into sections (rdSections): 📖 Books, 📝 Fanfics, 🎨 Manhwa / Manga
   / Manhua, 🎬 Movies, 📺 Shows, each with its ₱ total. Fanfics, comics and shows group
