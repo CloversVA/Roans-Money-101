@@ -221,8 +221,9 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   selected after logging (rdKL). Reading messages show above the form, then clear.
   Ongoing fanfics: type the fic's word count NOW from AO3 (b.wt); for a title already
   logged (rdLastW, any case) only the new words since the last log count (b.words =
-  now − last); a lower or equal count is refused with a message. "✅ The fic is
-  complete" (b.fin). Re-reads count the full word count. The Fanfics tally counts
+  now − last); a lower or equal count is refused with a message. The fanfic tick is
+  "🟢 Still ongoing (more chapters to come)" (owner's request): unticked = complete
+  (b.fin=1), ticked = ongoing; Edit shows the same tick (re_fin inverted for fanfics). Re-reads count the full word count. The Fanfics tally counts
   each fic once (distinct titles); words and ₱ add up every part.
   Watching (same goal, same Payments card "Reading & Watching reward"): "🎬 Movie" (one
   amount, S.wtM default ₱50) and "📺 Series / Anime / K-drama (episodes)" (kind b.ct,
@@ -236,9 +237,25 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Owner's reading rules (Option A, set once by S.rd5): up to 200 ₱50 · 201–400 ₱140 ·
   401–600 ₱230 · 601–800 ₱320 · 801–1000 ₱410 · over 1000 ₱500; NO reading cap
   (owner: "no capping"). Caps are removed PERMANENTLY: no cap boxes, rdCap()/wtCap()
-  always 0 (S.rd7 clears old S.rdCap/S.wtCap). The ⚙️ Reward rules sit INSIDE the Edit
-  goal form (no separate dropdown, no "Save rules" button): above "Save changes", which
-  saves the goal and the rules (eg → rdRead). Add/✕ buttons and "🔄 Use these rules on
+  always 0 (S.rd7 clears old S.rdCap/S.wtCap). The ⚙️ Reward rules sit in their OWN box
+  right under the Edit goal form, in the same Edit goal section (owner's later request),
+  with a "Save rules" button (eg, same as Save changes: saves the goal and the rules,
+  eg → rdRead). Inside, a folded "⚙️ Reward rules" dropdown with dropdowns inside
+  (owner: "too much"): 🏷️ Type names; 📚 Reading, holding its own dropdowns 📖 Rewards by
+  pages read (tiers, re-read %, rdr7), 📝 Fanfic sites, 🎨 Comic kinds; 🎬 Watching, holding
+  ⏱️ Rewards by hours watched (tiers, re-watch %, rdr8), 📺 Show kinds & movie length
+  (holding 🎬 Movie length rdr9 — label outside the box, "min" beside it — and 📺 Minutes
+  per episode rdr10), and the short-videos part titled by its type name (📱 Others). Rows in
+  the rules box keep ✕ on the same line (.rdrb .add>* grid-column:auto); ka/kx reopen the
+  list's dropdowns (kOpen). Add/✕ of a rule keeps its dropdowns open. Every dropdown's contents
+  are indented with a faint left guide line (dd body, and the outer ⚙️ Reward rules too),
+  so sub-dropdowns sit inside.
+  Reading goals have no Target date / Target boxes in Edit goal (eg keeps old values). Each summary shows a short
+  count/list (openA keys rdrules, rdr0–rdr6). rdr0 "🏷️ Type names": the six type labels are editable (S.rdTN[k], empty
+  = usual name, emoji RDKI stays; rdKN(k) used by the log form and Edit's Type).
+  The log form asks "📚 Reading / 🎬 Watching" first (rd_g; rdGrp: m/e/s = watching),
+  and the Type list (rd_k, rdKOpts) only shows that group's types; changing the group
+  rebuilds the list (no hidden <option>s, Safari ignores them). Add/✕ buttons and "🔄 Use these rules on
   everything already logged" stay in it.
   Also: 300 words/page, 8 pages/chapter, re-reads 50%, no reading
   cap; re-watches 25%, NO watching cap (owner removed it; S.rd6 sets S.wtCap 0). Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
@@ -246,16 +263,22 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   The list is split into sections (rdSections): 📖 Books, 📝 Fanfics, 🎨 Manhwa / Manga
   / Manhua, 🎬 Movies, 📺 Shows, each with its ₱ total. Fanfics, comics and shows group
   by title into a card ("🟢 Ongoing · up to Ep 16" / "✅ Finished", "✅ Mark finished" /
-  "↩️ Still ongoing" toggles b.fin) with an Items dropdown of each log. Every log has
+  "↩️ Still ongoing" toggles b.fin) with an Items dropdown of each log. ALWAYS newest
+  first (owner): cards by their latest log (rdLG), Items newest on top, Movies/Short videos
+  rows newest first, Payments reading card Items newest first. Comics and shows have two
+  ticks, "✅ Finished the series/show" and "🟢 Still ongoing (new chapters/episodes coming)"
+  (b.og; ticking one unticks the other, form and Edit). Card status: ✅ Finished, 🟢 Ongoing
+  (latest log og), else 📖 Reading / 📺 Watching. Every log has
   Edit (rdForm/rdEdit: title, kind, pages / word count now / from–to, date, re-read,
   finished; amount worked out again, a ticked one stays ticked and moves the new amount)
   and Delete (asks to confirm; goes to Recently deleted as kind "rd").
   Edit also has Type (re_k: switch book/fanfic/comic/movie/show; the form redraws for
-  it, rdEK), "Rename every log of this title" (fanfics, comics, shows) and Amount (₱,
-  own amount b.ovr; empty = from the rules). ⚙️ Reward rules has "🔄 Use these rules
+  it, rdEK), "Rename every log of this title" (fanfics, comics, shows). No Amount box (owner
+  removed it): saving an edit works the amount out from the rules and drops any old b.ovr. ⚙️ Reward rules has "🔄 Use these rules
   on everything already logged" (rdRecalc, asks to confirm, saves the typed rules
   first; skips own amounts; ticked logs stay ticked with their original move date,
-  rdPd/rdSet(b,on,dt)). Rule messages show inside the rules box (rdRN).
+  rdPd/rdSet(b,on,dt)). Rule messages show inside the rules box (rdRN). The "New rules apply…" note sits
+  under the ⚙️ Reward rules dropdown, outside its indent.
   Kinds are editable lists in ⚙️ Reward rules, each row name + number + ✕ (at least
   one stays) and "＋ Add …" (kRows/kRead/ka/kx): 📝 Fanfic sites · words per page
   (S.rdFK, default AO3 300; fanfic logs store the site in b.ct, picked in rd_fs),
@@ -264,7 +287,9 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   own kind's number (rdWp/rdCp/wtLen by b.ct, any case); a removed kind still shows on
   old logs. 🎬 Movie length stays one box.
   Books can be ⏸️ Paused (reading it again later) or 🚫 Didn't finish (DNF): the book
-  form's status picker (rd_st) + optional "Total pages" (rd_tp). Stored b.st "p"/"d",
+  form's status picker (rd_st) + "Total pages" (rd_tp), REQUIRED for Paused/DNF (owner: "not
+  optional"; filled from the title's last log if known; the stop page can't be past it; Edit
+  needs it too). Stored b.st "p"/"d",
   b.at (page reached), b.tp; b.pages = pages read in that log. Logging the same title
   again (▶️ Continue on its card prefills the title, rdPre) asks for the page you're on
   now; only the new pages count and a page ≤ the last stop is refused. A run of logs
@@ -279,11 +304,13 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   earlier years), then 📖 Books (finished), then "🚫 Didn’t finish", then the rest
   (rdBkParts/rdBkCard). Savings → Overview goal row reads "<goal> · ⏸️ N paused"
   (rdPsTag, current reading goal only) and stays visible even at ₱0.
-  ⏩ Speed for shows and movies (rd_sp / re_sp: 1, 1.25, 1.5, 1.75, 2x; b.sp): hours =
-  time ÷ speed (wtHrs), shown as "· ⏩ 2x". Show kind "Vertical drama" 1.5 min an
+  ⏩ Speed ONLY for Vertical drama shows (owner's request; isVd(ct) = /vertical/i;
+  rd_sp / re_sp: 1, 1.25, 1.5, 1.75, 2x; b.sp): hours = time ÷ speed (wtHrs), shown
+  as "· ⏩ 2x". Hidden for movies and every other show kind. Show kind "Vertical drama" 1.5 min an
   episode (in WTK defaults; S.rd8 adds it once to a saved S.wtKL).
   📱 Short videos · TikTok (kind "s"): the owner types the day's minutes from the iPad's
-  Screen Time (title defaults to "TikTok"); hours = minutes ÷ 60, reward = watching hour
+  Screen Time (title box just says "Title"; empty still saves as "TikTok"; no re-watch
+  tick for short videos, in the log form or Edit); hours = minutes ÷ 60, reward = watching hour
   rules × S.wtSv % (default 50, "📱 Short videos get (% of the watching reward)" in the
   rules). Own section "📱 Short videos" (plain rows) and a tally tile (hours · days · ₱).
   Rewards are an expense everywhere: category "Reading & Watching" (RDCAT, rdEnt(m)) in
@@ -302,6 +329,8 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   The tally splits 📖 Books · 📝 Fanfics · 🔁 Re-reads (count, pages/words, ₱). It
   counts in the Wants budget in the month finished (spent, stR T.w) and shows in Payments
   as "📚 Tonik · Reading reward" (rdCard, group tick + mini ticks, carried if unpaid).
+  Its due date is the LAST day of the month of the earliest unpaid log (rdDue), e.g.
+  "Due Jan 31 · Pending".
   Ticking moves it from the expenses account (shAcc) into the goal (mv + sv with rd);
   not counted as Saved in Left over (no double count), not GoTyme money (offGt).
 - Shared goals: starting balance per person (Add goal and Edit goal: Fhaye’s /
@@ -372,6 +401,50 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Shared logs it in the shared doc (S.addLog, adder = money-who) and buzzes the
   other's ntfy channel. The other sees "🔔 New shared from <adder>" on their
   dashboard ("your share ₱X", or "you paid · <adder> owes you ₱X") until "✓ Got it".
+
+- Reading goal tab texts stay short (owner: "too much"): no rules paragraph, only "💡 Comes
+  from your Wants budget and goes to Tonik when you tick it in Payments. Rules: Edit goal →
+  ⚙️ Reward rules." No "What you finish in <year> goes here" line. "📅 Duplicate for <next
+  year>" is a row AFTER "Done saving for this?" (Complete goal), shown until next year's goal
+  exists. Tally tiles flow (rdsum, auto-fill 150px; tiles at 0 are hidden; Saved is a full
+  row). The log form (rdf) is 2 columns on phones and 3 on iPad (≥700px), rows by CSS
+  order: Reading/Watching + Type (+ kind/status) → Title (full width) → the number boxes
+  (pages/words/from–to/minutes) BESIDE the date → hint, ticks, button. It is a wrapping
+  flex row (owner: "maximize the spaces"): boxes in a row share the full width, no empty
+  cells (2 per row on phones, up to 3 on iPad). Placeholders short
+  ("Minutes today", "Minutes (usual 120)").
+  Default type names (RDKD, owner's): 📖 Novel · 📝 Fanfic · 🎨 Comics · 🎬 Movie · 📺 Series
+  · 📱 Others (short videos).
+- Trial site: trial.html is made from index.html by `python3 make-trial.py` (no Firebase,
+  every storage key prefixed "trial:", yellow "🧪 Trial site" banner). Run it after every
+  change and commit both.
+
+- Reading goal, owner's later requests:
+  - Novels: the "📖 Books" section, "Books finished" tile, card/row tag and "Novels paused
+    last year" all say Novel(s) (rdTag "Novel"; short videos tag "Others").
+  - Novel series: "📚 Part of a series" tick (rd_sr) shows "Series name" (rd_sn) and
+    "Volume / book #" (rd_sv), stored b.ser / b.vol, shown as "📚 Stormlight #2" (rdSer). The
+    next volume fills in from the series' last one (rdSerLast, any case) unless typed. Edit
+    has Series / Volume.
+  - Fanfic box placeholder is just "Word count now" (no site name); hints don't name AO3.
+  - Fanfic pause / DNF (owner gives total words + current chapter): the status picker
+    (rd_st) shows for fanfics too; Paused/DNF asks "Total word count" (rd_p), "Chapter
+    you’re on" (rd_fc) and "Chapters posted" (rd_tp, filled from the last log). Words read =
+    round(total × chapter ÷ chapters) (rdPos; b.st, b.at = chapter, b.tp = chapters, b.wt =
+    total). Only words past the last position count (rdLastW uses rdPos). Runs are paid as
+    one read like books (rdRunFix/rdOpen/rdBkL/rdLastTp take a kind, "f"). Paused fics go to
+    "⏸️ Paused · pick up again" with ▶️ Continue (rdcn "f|title"); DNF fics stay in Fanfics
+    as "🚫 Didn’t finish at ch 5 of 20 · 15,000 words read". Edit has Status / Chapter /
+    Chapters posted. rdPaused counts paused novels and fics.
+
+  - The log button always reads "<icon> Log" (📖 Log, 🎬 Log, 📱 Log, ⏸️ Log, 🚫 Log),
+    never "Finished it" / "Watched it" / "Pause it".
+  - Physical books for comics and fanfics: "📕 Physical book (counts by pages, like a
+    novel)" tick (rd_ph / re_ph, b.phys). Ticked, the log follows the NOVEL rules (pages,
+    ✅/⏸️/🚫 status with required total pages, runs paid as one, ▶️ Continue keeps the tick
+    via rdPrePh) but stays in its own section (kind stays c/f). Cards read "📕 450 pages".
+    Paused physical comics/fanfics also go to "⏸️ Paused · pick up again" (PZ keys
+    "<kind>|title"). Edit's tick redraws the form (rdEPh).
 
 ## Checking changes
 Load the page headless (Playwright, Firebase blocked) and click through every tab
