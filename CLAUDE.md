@@ -193,8 +193,14 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   in that account's Expenses balance (acBal), listed as "📚 Not counted here …" in
   Accounts → Expenses. Any goal money kept outside GoTyme (BPI, MariBank) is taken out
   of the GoTyme balance (offGt) and noted on the goal's tab ("kept in MariBank").
-- Fhaye only: reading goal. A savings goal "Christmas book haul" (g.rd, made once by
-  S.rd1) for end-of-year book shopping, kept in Tonik. On its goal tab, "📚 Reading · <year>"
+- Fhaye only: reading goal. A savings goal "Christmas book haul <year>" (g.rd, g.yr;
+  made once by S.rd1; old ones get a year once, S.rd3) for end-of-year book shopping,
+  kept in Tonik. One goal per year: "📅 Duplicate for <next year>" on its tab makes the
+  next year's goal (same base name, same rules). Each log goes to the goal of its
+  date's year (rdGoalFor: latest goal with yr ≤ that year); Payments shows one "📚 Tonik"
+  card per goal; each goal's tab lists only its own logs ("Other years" lists the rest);
+  offGt takes every reading goal out of GoTyme. Date code in fix() must not use td
+  (not set yet); use new Date(). On its goal tab, "📚 Reading · <year>"
   tallies books, pages and money saved per year (no target) and has "📖 Finished it"
   (title, pages, date → S.books). Reward by page rules (S.rdR, default ≤500 ₱100, over
   500 ₱200): "⚙️ Reward rules" dropdown lists "Up to N pages → ₱X" rows plus a final
