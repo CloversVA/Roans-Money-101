@@ -382,6 +382,17 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   other's ntfy channel. The other sees "🔔 New shared from <adder>" on their
   dashboard ("your share ₱X", or "you paid · <adder> owes you ₱X") until "✓ Got it".
 
+- Reading goal tab texts stay short (owner: "too much"): no rules paragraph, only "💡 Comes
+  from your Wants budget and goes to Tonik when you tick it in Payments. Rules: Edit goal →
+  ⚙️ Reward rules." No "What you finish in <year> goes here" line. "📅 Duplicate for <next
+  year>" is a row AFTER "Done saving for this?" (Complete goal), shown until next year's goal
+  exists. Tally tiles flow (rdsum, auto-fill 150px; tiles at 0 are hidden; Saved is a full
+  row). The log form (rdf) is 2 columns on phones and 3 on iPad (≥700px), Title full width.
+  The episodes type is named "Series (episodes)".
+- Trial site: trial.html is made from index.html by `python3 make-trial.py` (no Firebase,
+  every storage key prefixed "trial:", yellow "🧪 Trial site" banner). Run it after every
+  change and commit both.
+
 ## Checking changes
 Load the page headless (Playwright, Firebase blocked) and click through every tab
 in all three profiles; there must be no console errors.
