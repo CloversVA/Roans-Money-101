@@ -50,6 +50,12 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Maya, subscriptions) and Borrowed paybacks, and ticking them lowers it. Borrowed
   rows are tickable (paid back from expenses). Cash/debit spends are "Paid when bought"
   (no tick). Unticking restores everything.
+- Shopee PayLater first payment (plFirst): purchase date + 10 days; if that lands on
+  or before the 5th, the first payment is that month's 15th, otherwise the next month's
+  15th (Jan 2 → Jan 12 → Feb 15; Dec 24 → Jan 3 → Jan 15). The purchase date is stored
+  on every installment (x.pd) and shown: plan card "Bought Jan 2, 2027 · Feb – Apr 2027",
+  each month "· bought Jan 2, 2027", payment items "Installment · bought …". The plan's
+  Edit has "Purchase date"; changing it moves the first due date.
 - Subscriptions have no "Skip months" option (owner removed it); old skipped months
   (s[4]) are ignored and count again. Only "Stop from <month>" / "Resume" stays (s[5]).
 - Categories: every expense type keeps the category picked when adding (cash/debit,
