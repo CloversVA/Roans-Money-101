@@ -246,7 +246,8 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   per episode rdr10), and the short-videos part titled by its type name (📱 Others). Rows in
   the rules box keep ✕ on the same line (.rdrb .add>* grid-column:auto); ka/kx reopen the
   list's dropdowns (kOpen). Add/✕ of a rule keeps its dropdowns open. Every dropdown's contents
-  are indented with a faint left guide line (dd body), so sub-dropdowns sit inside.
+  are indented with a faint left guide line (dd body, and the outer ⚙️ Reward rules too),
+  so sub-dropdowns sit inside.
   Reading goals have no Target date / Target boxes in Edit goal (eg keeps old values). Each summary shows a short
   count/list (openA keys rdrules, rdr0–rdr6). rdr0 "🏷️ Type names": the six type labels are editable (S.rdTN[k], empty
   = usual name, emoji RDKI stays; rdKN(k) used by the log form and Edit's Type).
