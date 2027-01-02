@@ -286,6 +286,11 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Screen Time (title defaults to "TikTok"); hours = minutes ÷ 60, reward = watching hour
   rules × S.wtSv % (default 50, "📱 Short videos get (% of the watching reward)" in the
   rules). Own section "📱 Short videos" (plain rows) and a tally tile (hours · days · ₱).
+  Rewards are an expense everywhere: category "Reading & watching" (RDCAT, rdEnt(m)) in
+  the Expenses "Where it went" pie, in Transactions (ledger rows "<icon> <title> ·
+  Reading & watching reward · <kind> · from Wants budget · into 🐷 <goal> · sent / not
+  sent yet", so category Opens and Future lists include them) and in the Transactions
+  "Expenses spent" tile (matches the dashboard Expenses tile).
 - The click handler clears `note` at the end of every tap; only "ux" and the reading
   actions (rda|res|rdy) keep theirs, so reading messages actually show.
 - Delete buttons that ask "Tap to confirm" must be listed in the click handler's ask
