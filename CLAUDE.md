@@ -246,6 +246,12 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Edit (rdForm/rdEdit: title, kind, pages / word count now / from–to, date, re-read,
   finished; amount worked out again, a ticked one stays ticked and moves the new amount)
   and Delete (asks to confirm; goes to Recently deleted as kind "rd").
+  Edit also has Type (re_k: switch book/fanfic/comic/movie/show; the form redraws for
+  it, rdEK), "Rename every log of this title" (fanfics, comics, shows) and Amount (₱,
+  own amount b.ovr; empty = from the rules). ⚙️ Reward rules has "🔄 Use these rules
+  on everything already logged" (rdRecalc, asks to confirm, saves the typed rules
+  first; skips own amounts; ticked logs stay ticked with their original move date,
+  rdPd/rdSet(b,on,dt)). Rule messages show inside the rules box (rdRN).
 - Delete buttons that ask "Tap to confirm" must be listed in the click handler's ask
   regex (d…|xd|rdd|trd), or the second tap never confirms.
   "🔁 This is a re-read" gives S.rdRe % of the reward (default 50); the same title can
