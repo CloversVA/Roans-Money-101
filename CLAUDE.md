@@ -199,7 +199,14 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   (title, pages, date → S.books). Reward by page rules (S.rdR, default ≤500 ₱100, over
   500 ₱200): "⚙️ Reward rules" dropdown lists "Up to N pages → ₱X" rows plus a final
   "Over N pages" row; "＋ Add a rule", ✕ and "Save rules". Each book stores its amount
-  when logged (b.amt), so rule changes never change books already logged. It
+  when logged (b.amt), so rule changes never change books already logged.
+  Fanfics (AO3): the log form picks "📖 Book (pages)" or "📝 Fanfic · AO3 (words)";
+  words → pages at S.rdW words a page (default 300) and use the same page rules.
+  "🔁 This is a re-read" gives S.rdRe % of the reward (default 50); the same title can
+  be logged again for each re-read. Optional monthly cap S.rdCap (₱, empty = none):
+  a log that goes over it saves only what's left, or ₱0 ("🧢 Over this month’s cap";
+  kept visible with data-k0, not in Payments). All three are set in ⚙️ Reward rules.
+  The tally splits 📖 Books · 📝 Fanfics · 🔁 Re-reads (count, pages/words, ₱). It
   counts in the Wants budget in the month finished (spent, stR T.w) and shows in Payments
   as "📚 Tonik · Reading reward" (rdCard, group tick + mini ticks, carried if unpaid).
   Ticking moves it from the expenses account (shAcc) into the goal (mv + sv with rd);
