@@ -274,6 +274,11 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   ("⏸️ Paused at p. 180 of 450" / "🚫 Didn’t finish …" / "✅ Finished · 450 pages").
   Tally: "Books finished" counts logs without st, plus "⏸️ N paused · 🚫 N DNF"
   (titles whose latest log has that status). Edit has Status / Stopped at / Total pages.
+  Sections on the goal tab: "⏸️ Paused · pick up again" FIRST (titles whose latest log
+  is paused, with ▶️ Continue; the current year's goal also lists books paused in
+  earlier years), then 📖 Books (finished), then "🚫 Didn’t finish", then the rest
+  (rdBkParts/rdBkCard). Savings → Overview goal row reads "<goal> · ⏸️ N paused"
+  (rdPsTag, current reading goal only) and stays visible even at ₱0.
 - The click handler clears `note` at the end of every tap; only "ux" and the reading
   actions (rda|res|rdy) keep theirs, so reading messages actually show.
 - Delete buttons that ask "Tap to confirm" must be listed in the click handler's ask
