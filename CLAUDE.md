@@ -224,7 +224,7 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   now − last); a lower or equal count is refused with a message. "✅ The fic is
   complete" (b.fin). Re-reads count the full word count. The Fanfics tally counts
   each fic once (distinct titles); words and ₱ add up every part.
-  Watching (same goal, same Payments card "Reading & watching reward"): "🎬 Movie" (one
+  Watching (same goal, same Payments card "Reading & Watching reward"): "🎬 Movie" (one
   amount, S.wtM default ₱50) and "📺 Series / Anime / K-drama (episodes)" (kind b.ct,
   From/To episode like comic chapters, next episode filled in per title, "✅ Finished
   the show"). Watching counts by TIME (owner's choice): hours = episodes × usual
@@ -242,7 +242,7 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   everything already logged" stay in it.
   Also: 300 words/page, 8 pages/chapter, re-reads 50%, no reading
   cap; re-watches 25%, NO watching cap (owner removed it; S.rd6 sets S.wtCap 0). Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
-  Re-watches; the heading reads "📚 Reading & watching · <year>".
+  Re-watches; the heading reads "📚 Reading & Watching · <year>".
   The list is split into sections (rdSections): 📖 Books, 📝 Fanfics, 🎨 Manhwa / Manga
   / Manhua, 🎬 Movies, 📺 Shows, each with its ₱ total. Fanfics, comics and shows group
   by title into a card ("🟢 Ongoing · up to Ep 16" / "✅ Finished", "✅ Mark finished" /
@@ -286,9 +286,9 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Screen Time (title defaults to "TikTok"); hours = minutes ÷ 60, reward = watching hour
   rules × S.wtSv % (default 50, "📱 Short videos get (% of the watching reward)" in the
   rules). Own section "📱 Short videos" (plain rows) and a tally tile (hours · days · ₱).
-  Rewards are an expense everywhere: category "Reading & watching" (RDCAT, rdEnt(m)) in
+  Rewards are an expense everywhere: category "Reading & Watching" (RDCAT, rdEnt(m)) in
   the Expenses "Where it went" pie, in Transactions (ledger rows "<icon> <title> ·
-  Reading & watching reward · <kind> · from Wants budget · into 🐷 <goal> · sent / not
+  Reading & Watching reward · <kind> · from Wants budget · into 🐷 <goal> · sent / not
   sent yet", so category Opens and Future lists include them) and in the Transactions
   "Expenses spent" tile (matches the dashboard Expenses tile).
 - The click handler clears `note` at the end of every tap; only "ux" and the reading
