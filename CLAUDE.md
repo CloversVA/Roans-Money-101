@@ -263,6 +263,19 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   📺 Show kinds · minutes per episode (S.wtKL, default the WTK list). Each log uses its
   own kind's number (rdWp/rdCp/wtLen by b.ct, any case); a removed kind still shows on
   old logs. 🎬 Movie length stays one box.
+  Books can be ⏸️ Paused (reading it again later) or 🚫 Didn't finish (DNF): the book
+  form's status picker (rd_st) + optional "Total pages" (rd_tp). Stored b.st "p"/"d",
+  b.at (page reached), b.tp; b.pages = pages read in that log. Logging the same title
+  again (▶️ Continue on its card prefills the title, rdPre) asks for the page you're on
+  now; only the new pages count and a page ≤ the last stop is refused. A run of logs
+  (until one without st) is paid as ONE book (rdRunFix: each log gets tier(pages so
+  far) − what earlier logs got), so pause + finish = the same as reading it in one go;
+  DNF pays by pages read. Books with several logs or a status group into a card
+  ("⏸️ Paused at p. 180 of 450" / "🚫 Didn’t finish …" / "✅ Finished · 450 pages").
+  Tally: "Books finished" counts logs without st, plus "⏸️ N paused · 🚫 N DNF"
+  (titles whose latest log has that status). Edit has Status / Stopped at / Total pages.
+- The click handler clears `note` at the end of every tap; only "ux" and the reading
+  actions (rda|res|rdy) keep theirs, so reading messages actually show.
 - Delete buttons that ask "Tap to confirm" must be listed in the click handler's ask
   regex (d…|xd|rdd|trd), or the second tap never confirms.
   "🔁 This is a re-read" gives S.rdRe % of the reward (default 50); the same title can
