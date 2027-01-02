@@ -218,9 +218,15 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Watching (same goal, same Payments card "Reading & watching reward"): "🎬 Movie" (one
   amount, S.wtM default ₱50) and "📺 Series / Anime / K-drama (episodes)" (kind b.ct,
   From/To episode like comic chapters, next episode filled in per title, "✅ Finished
-  the show"). Episode rules S.wtR (default up to 8 → ₱50, over → ₱100), re-watch %
-  S.wtRe (default 50) and a watching monthly cap S.wtCap, separate from reading, all in
-  ⚙️ Reward rules → 🎬 Watching. Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
+  the show"). Watching counts by TIME (owner's choice): hours = episodes × usual
+  episode length of its kind (WTK: Anime 24, Donghua 20, C-drama 45, K-drama 65, Disney
+  22, Cartoon 22, Series 45, Other 40 min; S.wtL) or a movie's minutes (optional, usual
+  S.wtMl 120). Hour rules S.wtH (up to 2.5 hrs ₱30 · 2.5–6 ₱45 · 6–12 ₱60 · over 12
+  ₱90), re-watch % S.wtRe and a watching monthly cap S.wtCap, separate from reading, all
+  in ⚙️ Reward rules → 🎬 Watching (lengths editable). Logs store b.hrs (and b.mins).
+  Owner-agreed settings applied once (S.rd2): reading up to 200 ₱50 · 201–400 ₱100 ·
+  401–700 ₱150 · over 700 ₱200, 300 words/page, 8 pages/chapter, re-reads 50%, reading
+  cap ₱1,000; re-watches 25%, watching cap ₱300. Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
   Re-watches; the heading reads "📚 Reading & watching · <year>".
   The list is split into sections (rdSections): 📖 Books, 📝 Fanfics, 🎨 Manhwa / Manga
   / Manhua, 🎬 Movies, 📺 Shows, each with its ₱ total. Fanfics, comics and shows group
