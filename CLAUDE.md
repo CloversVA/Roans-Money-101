@@ -437,6 +437,15 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
     as "🚫 Didn’t finish at ch 5 of 20 · 15,000 words read". Edit has Status / Chapter /
     Chapters posted. rdPaused counts paused novels and fics.
 
+  - The log button always reads "<icon> Log" (📖 Log, 🎬 Log, 📱 Log, ⏸️ Log, 🚫 Log),
+    never "Finished it" / "Watched it" / "Pause it".
+  - Physical books for comics and fanfics: "📕 Physical book (counts by pages, like a
+    novel)" tick (rd_ph / re_ph, b.phys). Ticked, the log follows the NOVEL rules (pages,
+    ✅/⏸️/🚫 status with required total pages, runs paid as one, ▶️ Continue keeps the tick
+    via rdPrePh) but stays in its own section (kind stays c/f). Cards read "📕 450 pages".
+    Paused physical comics/fanfics also go to "⏸️ Paused · pick up again" (PZ keys
+    "<kind>|title"). Edit's tick redraws the form (rdEPh).
+
 ## Checking changes
 Load the page headless (Playwright, Firebase blocked) and click through every tab
 in all three profiles; there must be no console errors.
