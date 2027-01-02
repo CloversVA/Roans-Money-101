@@ -279,6 +279,13 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   earlier years), then 📖 Books (finished), then "🚫 Didn’t finish", then the rest
   (rdBkParts/rdBkCard). Savings → Overview goal row reads "<goal> · ⏸️ N paused"
   (rdPsTag, current reading goal only) and stays visible even at ₱0.
+  ⏩ Speed for shows and movies (rd_sp / re_sp: 1, 1.25, 1.5, 1.75, 2x; b.sp): hours =
+  time ÷ speed (wtHrs), shown as "· ⏩ 2x". Show kind "Vertical drama" 1.5 min an
+  episode (in WTK defaults; S.rd8 adds it once to a saved S.wtKL).
+  📱 Short videos · TikTok (kind "s"): the owner types the day's minutes from the iPad's
+  Screen Time (title defaults to "TikTok"); hours = minutes ÷ 60, reward = watching hour
+  rules × S.wtSv % (default 50, "📱 Short videos get (% of the watching reward)" in the
+  rules). Own section "📱 Short videos" (plain rows) and a tally tile (hours · days · ₱).
 - The click handler clears `note` at the end of every tap; only "ux" and the reading
   actions (rda|res|rdy) keep theirs, so reading messages actually show.
 - Delete buttons that ask "Tap to confirm" must be listed in the click handler's ask
