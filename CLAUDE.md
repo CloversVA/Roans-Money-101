@@ -239,10 +239,10 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   always 0 (S.rd7 clears old S.rdCap/S.wtCap). The ⚙️ Reward rules sit INSIDE the Edit
   goal form, above "Save changes" (which saves the goal and the rules, eg → rdRead; no
   "Save rules" button), as a folded "⚙️ Reward rules" dropdown with dropdowns inside
-  (owner: "too much"): 📖 Reading · pages → ₱ (tiers, re-read %), 📝 Fanfic sites,
-  🎨 Comic kinds, 🎬 Watching · hours → ₱ (tiers, re-watch %), 📺 Show kinds & movie
-  length, 📱 Short videos; each summary shows a short count/list (openA keys rdrules,
-  rdr0–rdr6). rdr0 "🏷️ Type names": the six type labels are editable (S.rdTN[k], empty
+  (owner: "too much"): 🏷️ Type names; 📚 Reading (page tiers, re-read %, and INSIDE it
+  📝 Fanfic sites and 🎨 Comic kinds); 🎬 Watching (hour tiers, re-watch %, and INSIDE it
+  📺 Show kinds & movie length and 📱 Short videos). Each summary shows a short
+  count/list (openA keys rdrules, rdr0–rdr6). rdr0 "🏷️ Type names": the six type labels are editable (S.rdTN[k], empty
   = usual name, emoji RDKI stays; rdKN(k) used by the log form and Edit's Type).
   The log form asks "📚 Reading / 🎬 Watching" first (rd_g; rdGrp: m/e/s = watching),
   and the Type list (rd_k, rdKOpts) only shows that group's types; changing the group
