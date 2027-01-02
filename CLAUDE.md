@@ -50,6 +50,10 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Maya, subscriptions) and Borrowed paybacks, and ticking them lowers it. Borrowed
   rows are tickable (paid back from expenses). Cash/debit spends are "Paid when bought"
   (no tick). Unticking restores everything.
+- Categories: every expense type keeps the category picked when adding (cash/debit,
+  credit card, subscriptions s[10], Shopee PayLater x.cat, Borrowed), and every edit form
+  has a Category (catSel): spends, subscriptions, PayLater plans (all months) and single
+  PayLater items, Borrowed. Old ones without one fall back to Subscription / Shopping.
 - Installments: Edit and Delete only on the plan (main transaction). Monthly rows
   only get Open (in Transactions: "View plan").
 - Shared savings never create a payment or anything owed (including starting
