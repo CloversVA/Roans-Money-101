@@ -18,8 +18,13 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
     gets its own mini tick, even when it is the only one (shared, Borrowed, loans).
     Proof ("📎 Add proof" / "📎 Mae’s proof") is ALWAYS on the individual items,
     never on the group card, even for a single item, in every list (solo, pays you,
-    Shared Who owes who). Card bills (Maya, Shopee PayLater) are paid as one bill:
-    group tick only.
+    Shared Who owes who). Credit card bills (Maya, Shopee PayLater, credit cards) have
+    the group tick AND a mini tick per item (owner's later request): ticking an item
+    (S.cpi, key cik = "<bill month>|<card>|<item key>") takes it off the card's amount
+    and "Still to pay" and out of the expenses account (billOut); the card reads
+    "₱X paid · Pending", turns ✓ Paid when every item is ticked (sets S.paid), and
+    unticking one item of a paid bill leaves the others ticked. The group tick still
+    ticks/unticks the whole bill. Cash/debit "Paid when bought" stays without ticks.
   - Count later months when the user views them. Every list shows the items dated in
     the viewed period PLUS anything still unpaid from earlier months (owner's later
     request: carry unpaid over). Monthly views only (cryOn), from START on. Carried
