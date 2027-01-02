@@ -263,7 +263,12 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   The list is split into sections (rdSections): 📖 Books, 📝 Fanfics, 🎨 Manhwa / Manga
   / Manhua, 🎬 Movies, 📺 Shows, each with its ₱ total. Fanfics, comics and shows group
   by title into a card ("🟢 Ongoing · up to Ep 16" / "✅ Finished", "✅ Mark finished" /
-  "↩️ Still ongoing" toggles b.fin) with an Items dropdown of each log. Every log has
+  "↩️ Still ongoing" toggles b.fin) with an Items dropdown of each log. ALWAYS newest
+  first (owner): cards by their latest log (rdLG), Items newest on top, Movies/Short videos
+  rows newest first, Payments reading card Items newest first. Comics and shows have two
+  ticks, "✅ Finished the series/show" and "🟢 Still ongoing (new chapters/episodes coming)"
+  (b.og; ticking one unticks the other, form and Edit). Card status: ✅ Finished, 🟢 Ongoing
+  (latest log og), else 📖 Reading / 📺 Watching. Every log has
   Edit (rdForm/rdEdit: title, kind, pages / word count now / from–to, date, re-read,
   finished; amount worked out again, a ticked one stays ticked and moves the new amount)
   and Delete (asks to confirm; goes to Recently deleted as kind "rd").
@@ -272,7 +277,8 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   removed it): saving an edit works the amount out from the rules and drops any old b.ovr. ⚙️ Reward rules has "🔄 Use these rules
   on everything already logged" (rdRecalc, asks to confirm, saves the typed rules
   first; skips own amounts; ticked logs stay ticked with their original move date,
-  rdPd/rdSet(b,on,dt)). Rule messages show inside the rules box (rdRN).
+  rdPd/rdSet(b,on,dt)). Rule messages show inside the rules box (rdRN). The "New rules apply…" note sits
+  under the ⚙️ Reward rules dropdown, outside its indent.
   Kinds are editable lists in ⚙️ Reward rules, each row name + number + ✕ (at least
   one stays) and "＋ Add …" (kRows/kRead/ka/kx): 📝 Fanfic sites · words per page
   (S.rdFK, default AO3 300; fanfic logs store the site in b.ct, picked in rd_fs),
@@ -403,7 +409,9 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   exists. Tally tiles flow (rdsum, auto-fill 150px; tiles at 0 are hidden; Saved is a full
   row). The log form (rdf) is 2 columns on phones and 3 on iPad (≥700px), rows by CSS
   order: Reading/Watching + Type (+ kind/status) → Title (full width) → the number boxes
-  (pages/words/from–to/minutes) BESIDE the date → hint, ticks, button. Placeholders short
+  (pages/words/from–to/minutes) BESIDE the date → hint, ticks, button. It is a wrapping
+  flex row (owner: "maximize the spaces"): boxes in a row share the full width, no empty
+  cells (2 per row on phones, up to 3 on iPad). Placeholders short
   ("Minutes today", "Minutes (usual 120)").
   Default type names (RDKD, owner's): 📖 Novel · 📝 Fanfic · 🎨 Comics · 🎬 Movie · 📺 Series
   · 📱 Others (short videos).
