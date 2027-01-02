@@ -118,6 +118,12 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   accounts) → shared loans → "<other> pays you". Same in
   the Shared profile's Who owes who (shared loans after expenses). A solo loan is
   in a dropdown even when alone.
+- Transactions → "🗑️ Recently deleted" (last tab, all three profiles): every deleted
+  transaction (expense, Shopee PayLater plan or month, loan with its payments,
+  subscription, savings deposit/withdrawal, Borrowed, income, family) is saved first in
+  S.trash (trash(), kept 30 days). "Edit & restore" opens a form (name, amount, date /
+  day / purchase date, category) and "♻️ Restore" puts it back with the edits (PayLater
+  and loans rebuild their months; paid ticks kept). "Delete forever" asks to confirm.
 - Transactions: completed expenses stay in place (no "Completed" section). Income:
   upcoming on top, received at the bottom of the section, green like paid items.
 - Accounts → "✏️ Manage accounts" starts with "Income, Expenses and Savings" (Edit:
