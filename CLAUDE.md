@@ -200,7 +200,9 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   next year's goal (same base name, same rules). Each log goes to the goal of its
   date's year (rdGoalFor: latest goal with yr ≤ that year); Payments shows one "📚 Tonik"
   card per goal; each goal's tab lists only its own logs ("Other years" lists the rest);
-  offGt takes every reading goal out of GoTyme. Date code in fix() must not use td
+  offGt takes every reading goal out of GoTyme. Once a year is over AND the next year's goal exists,
+  that year's goal is completed automatically (rdAuto in render, done = Dec 31 of its
+  year) and moves to Savings → Completed goals; Reopen sets g.rdKeep so it stays open. Date code in fix() must not use td
   (not set yet); use new Date(). On its goal tab, "📚 Reading · <year>"
   tallies books, pages and money saved per year (no target) and has "📖 Finished it"
   (title, pages, date → S.books). Reward by page rules (S.rdR, default ≤500 ₱100, over
