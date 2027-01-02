@@ -318,6 +318,8 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   The tally splits 📖 Books · 📝 Fanfics · 🔁 Re-reads (count, pages/words, ₱). It
   counts in the Wants budget in the month finished (spent, stR T.w) and shows in Payments
   as "📚 Tonik · Reading reward" (rdCard, group tick + mini ticks, carried if unpaid).
+  Its due date is the LAST day of the month of the earliest unpaid log (rdDue), e.g.
+  "Due Jan 31 · Pending".
   Ticking moves it from the expenses account (shAcc) into the goal (mv + sv with rd);
   not counted as Saved in Left over (no double count), not GoTyme money (offGt).
 - Shared goals: starting balance per person (Add goal and Edit goal: Fhaye’s /
