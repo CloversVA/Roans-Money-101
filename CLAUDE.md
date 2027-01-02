@@ -196,7 +196,10 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
 - Fhaye only: reading goal. A savings goal "Christmas book haul" (g.rd, made once by
   S.rd1) for end-of-year book shopping, kept in Tonik. On its goal tab, "📚 Reading · <year>"
   tallies books, pages and money saved per year (no target) and has "📖 Finished it"
-  (title, pages, date → S.books). Reward: ≤500 pages ₱100, over 500 ₱200 (rdAmt). It
+  (title, pages, date → S.books). Reward by page rules (S.rdR, default ≤500 ₱100, over
+  500 ₱200): "⚙️ Reward rules" dropdown lists "Up to N pages → ₱X" rows plus a final
+  "Over N pages" row; "＋ Add a rule", ✕ and "Save rules". Each book stores its amount
+  when logged (b.amt), so rule changes never change books already logged. It
   counts in the Wants budget in the month finished (spent, stR T.w) and shows in Payments
   as "📚 Tonik · Reading reward" (rdCard, group tick + mini ticks, carried if unpaid).
   Ticking moves it from the expenses account (shAcc) into the goal (mv + sv with rd);
