@@ -215,6 +215,22 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   now − last); a lower or equal count is refused with a message. "✅ The fic is
   complete" (b.fin). Re-reads count the full word count. The Fanfics tally counts
   each fic once (distinct titles); words and ₱ add up every part.
+  Watching (same goal, same Payments card "Reading & watching reward"): "🎬 Movie" (one
+  amount, S.wtM default ₱50) and "📺 Series / Anime / K-drama (episodes)" (kind b.ct,
+  From/To episode like comic chapters, next episode filled in per title, "✅ Finished
+  the show"). Episode rules S.wtR (default up to 8 → ₱50, over → ₱100), re-watch %
+  S.wtRe (default 50) and a watching monthly cap S.wtCap, separate from reading, all in
+  ⚙️ Reward rules → 🎬 Watching. Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
+  Re-watches; the heading reads "📚 Reading & watching · <year>".
+  The list is split into sections (rdSections): 📖 Books, 📝 Fanfics, 🎨 Manhwa / Manga
+  / Manhua, 🎬 Movies, 📺 Shows, each with its ₱ total. Fanfics, comics and shows group
+  by title into a card ("🟢 Ongoing · up to Ep 16" / "✅ Finished", "✅ Mark finished" /
+  "↩️ Still ongoing" toggles b.fin) with an Items dropdown of each log. Every log has
+  Edit (rdForm/rdEdit: title, kind, pages / word count now / from–to, date, re-read,
+  finished; amount worked out again, a ticked one stays ticked and moves the new amount)
+  and Delete (asks to confirm; goes to Recently deleted as kind "rd").
+- Delete buttons that ask "Tap to confirm" must be listed in the click handler's ask
+  regex (d…|xd|rdd|trd), or the second tap never confirms.
   "🔁 This is a re-read" gives S.rdRe % of the reward (default 50); the same title can
   be logged again for each re-read. Optional monthly cap S.rdCap (₱, empty = none):
   a log that goes over it saves only what's left, or ₱0 ("🧢 Over this month’s cap";
