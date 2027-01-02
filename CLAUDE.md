@@ -193,6 +193,14 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   in that account's Expenses balance (acBal), listed as "📚 Not counted here …" in
   Accounts → Expenses. Any goal money kept outside GoTyme (BPI, MariBank) is taken out
   of the GoTyme balance (offGt) and noted on the goal's tab ("kept in MariBank").
+- Fhaye only: reading goal. A savings goal "Christmas book haul" (g.rd, made once by
+  S.rd1) for end-of-year book shopping, kept in Tonik. On its goal tab, "📚 Reading · <year>"
+  tallies books, pages and money saved per year (no target) and has "📖 Finished it"
+  (title, pages, date → S.books). Reward: ≤500 pages ₱100, over 500 ₱200 (rdAmt). It
+  counts in the Wants budget in the month finished (spent, stR T.w) and shows in Payments
+  as "📚 Tonik · Reading reward" (rdCard, group tick + mini ticks, carried if unpaid).
+  Ticking moves it from the expenses account (shAcc) into the goal (mv + sv with rd);
+  not counted as Saved in Left over (no double count), not GoTyme money (offGt).
 - Shared goals: starting balance per person (Add goal and Edit goal: Fhaye’s /
   Mae’s), saved as one o:1 entry by "each" with sp [F,M] (setStartSh). Old ones
   without an owner count half each.
