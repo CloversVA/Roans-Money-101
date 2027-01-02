@@ -388,7 +388,8 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   year>" is a row AFTER "Done saving for this?" (Complete goal), shown until next year's goal
   exists. Tally tiles flow (rdsum, auto-fill 150px; tiles at 0 are hidden; Saved is a full
   row). The log form (rdf) is 2 columns on phones and 3 on iPad (≥700px), Title full width.
-  The episodes type is named "Series (episodes)".
+  Default type names (RDKD, owner's): 📖 Book · 📝 Fanfic · 🎨 Comics · 🎬 Movie · 📺 Series
+  · 📱 Others (short videos).
 - Trial site: trial.html is made from index.html by `python3 make-trial.py` (no Firebase,
   every storage key prefixed "trial:", yellow "🧪 Trial site" banner). Run it after every
   change and commit both.
