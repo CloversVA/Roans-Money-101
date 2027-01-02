@@ -56,6 +56,8 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   on every installment (x.pd) and shown: plan card "Bought Jan 2, 2027 · Feb – Apr 2027",
   each month "· bought Jan 2, 2027", payment items "Installment · bought …". The plan's
   Edit has "Purchase date"; changing it moves the first due date.
+- Shopee PayLater lists put the most recently added first (by id = when added): Expenses →
+  Bills plans (plGroups) and the PayLater bill's Items in Payments (payCards).
 - Subscriptions have no "Skip months" option (owner removed it); old skipped months
   (s[4]) are ignored and count again. Only "Stop from <month>" / "Resume" stays (s[5]).
 - Categories: every expense type keeps the category picked when adding (cash/debit,
