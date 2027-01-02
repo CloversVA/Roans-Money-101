@@ -237,7 +237,8 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   401–600 ₱230 · 601–800 ₱320 · 801–1000 ₱410 · over 1000 ₱500; NO reading cap
   (owner: "no capping"). Caps are removed PERMANENTLY: no cap boxes, rdCap()/wtCap()
   always 0 (S.rd7 clears old S.rdCap/S.wtCap). The ⚙️ Reward rules sit INSIDE the Edit
-  goal form, above "Save changes" (which saves the goal and the rules, eg → rdRead; no
+  goal form, in their own bordered box (.rdrb), above "Save changes" (which saves the goal
+  and the rules, eg → rdRead; no
   "Save rules" button), as a folded "⚙️ Reward rules" dropdown with dropdowns inside
   (owner: "too much"): 🏷️ Type names; 📚 Reading, holding its own dropdowns 📖 Rewards by
   pages read (tiers, re-read %, rdr7), 📝 Fanfic sites, 🎨 Comic kinds; 🎬 Watching, holding
