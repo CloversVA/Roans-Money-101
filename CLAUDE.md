@@ -215,6 +215,13 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   now − last); a lower or equal count is refused with a message. "✅ The fic is
   complete" (b.fin). Re-reads count the full word count. The Fanfics tally counts
   each fic once (distinct titles); words and ₱ add up every part.
+  Watching (same goal, same Payments card "Reading & watching reward"): "🎬 Movie" (one
+  amount, S.wtM default ₱50) and "📺 Series / Anime / K-drama (episodes)" (kind b.ct,
+  From/To episode like comic chapters, next episode filled in per title, "✅ Finished
+  the show"). Episode rules S.wtR (default up to 8 → ₱50, over → ₱100), re-watch %
+  S.wtRe (default 50) and a watching monthly cap S.wtCap, separate from reading, all in
+  ⚙️ Reward rules → 🎬 Watching. Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
+  Re-watches; the heading reads "📚 Reading & watching · <year>".
   "🔁 This is a re-read" gives S.rdRe % of the reward (default 50); the same title can
   be logged again for each re-read. Optional monthly cap S.rdCap (₱, empty = none):
   a log that goes over it saves only what's left, or ₱0 ("🧢 Over this month’s cap";
