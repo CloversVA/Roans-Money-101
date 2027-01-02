@@ -242,7 +242,11 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   (owner: "too much"): 📖 Reading · pages → ₱ (tiers, re-read %), 📝 Fanfic sites,
   🎨 Comic kinds, 🎬 Watching · hours → ₱ (tiers, re-watch %), 📺 Show kinds & movie
   length, 📱 Short videos; each summary shows a short count/list (openA keys rdrules,
-  rdr1–rdr6). Add/✕ buttons and "🔄 Use these rules on
+  rdr0–rdr6). rdr0 "🏷️ Type names": the six type labels are editable (S.rdTN[k], empty
+  = usual name, emoji RDKI stays; rdKN(k) used by the log form and Edit's Type).
+  The log form asks "📚 Reading / 🎬 Watching" first (rd_g; rdGrp: m/e/s = watching),
+  and the Type list (rd_k, rdKOpts) only shows that group's types; changing the group
+  rebuilds the list (no hidden <option>s, Safari ignores them). Add/✕ buttons and "🔄 Use these rules on
   everything already logged" stay in it.
   Also: 300 words/page, 8 pages/chapter, re-reads 50%, no reading
   cap; re-watches 25%, NO watching cap (owner removed it; S.rd6 sets S.wtCap 0). Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
@@ -283,8 +287,9 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   earlier years), then 📖 Books (finished), then "🚫 Didn’t finish", then the rest
   (rdBkParts/rdBkCard). Savings → Overview goal row reads "<goal> · ⏸️ N paused"
   (rdPsTag, current reading goal only) and stays visible even at ₱0.
-  ⏩ Speed for shows and movies (rd_sp / re_sp: 1, 1.25, 1.5, 1.75, 2x; b.sp): hours =
-  time ÷ speed (wtHrs), shown as "· ⏩ 2x". Show kind "Vertical drama" 1.5 min an
+  ⏩ Speed ONLY for Vertical drama shows (owner's request; isVd(ct) = /vertical/i;
+  rd_sp / re_sp: 1, 1.25, 1.5, 1.75, 2x; b.sp): hours = time ÷ speed (wtHrs), shown
+  as "· ⏩ 2x". Hidden for movies and every other show kind. Show kind "Vertical drama" 1.5 min an
   episode (in WTK defaults; S.rd8 adds it once to a saved S.wtKL).
   📱 Short videos · TikTok (kind "s"): the owner types the day's minutes from the iPad's
   Screen Time (title defaults to "TikTok"); hours = minutes ÷ 60, reward = watching hour
