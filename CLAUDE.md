@@ -253,6 +253,13 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   on everything already logged" (rdRecalc, asks to confirm, saves the typed rules
   first; skips own amounts; ticked logs stay ticked with their original move date,
   rdPd/rdSet(b,on,dt)). Rule messages show inside the rules box (rdRN).
+  Kinds are editable lists in ⚙️ Reward rules, each row name + number + ✕ (at least
+  one stays) and "＋ Add …" (kRows/kRead/ka/kx): 📝 Fanfic sites · words per page
+  (S.rdFK, default AO3 300; fanfic logs store the site in b.ct, picked in rd_fs),
+  🎨 Comic kinds · pages per chapter (S.rdCK, default Manhwa/Manga/Manhua),
+  📺 Show kinds · minutes per episode (S.wtKL, default the WTK list). Each log uses its
+  own kind's number (rdWp/rdCp/wtLen by b.ct, any case); a removed kind still shows on
+  old logs. 🎬 Movie length stays one box.
 - Delete buttons that ask "Tap to confirm" must be listed in the click handler's ask
   regex (d…|xd|rdd|trd), or the second tap never confirms.
   "🔁 This is a re-read" gives S.rdRe % of the reward (default 50); the same title can
