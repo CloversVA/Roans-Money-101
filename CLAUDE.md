@@ -233,11 +233,12 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   S.wtMl 120). Hour rules S.wtH (up to 2.5 hrs ₱30 · 2.5–6 ₱45 · 6–12 ₱60 · over 12
   ₱90), re-watch % S.wtRe and a watching monthly cap S.wtCap, separate from reading, all
   in ⚙️ Reward rules → 🎬 Watching (lengths editable). Logs store b.hrs (and b.mins).
-  Owner's reading rules (S.rd2, updated once by S.rd4): up to 200 ₱50 · 201–400 ₱100 ·
-  401–600 ₱150 · 601–800 ₱200 · 801–1000 ₱250 · over 1000 ₱500. The ⚙️ Reward rules box
+  Owner's reading rules (Option A, set once by S.rd5): up to 200 ₱50 · 201–400 ₱140 ·
+  401–600 ₱230 · 601–800 ₱320 · 801–1000 ₱410 · over 1000 ₱500; NO reading cap
+  (owner: "no capping"; S.rdCap 0). The ⚙️ Reward rules box
   sits between Edit goal and "Done saving for this?" at the bottom of the goal's tab.
-  Also: 300 words/page, 8 pages/chapter, re-reads 50%, reading
-  cap ₱1,000; re-watches 25%, watching cap ₱300. Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
+  Also: 300 words/page, 8 pages/chapter, re-reads 50%, no reading
+  cap; re-watches 25%, NO watching cap (owner removed it; S.rd6 sets S.wtCap 0). Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
   Re-watches; the heading reads "📚 Reading & watching · <year>".
   The list is split into sections (rdSections): 📖 Books, 📝 Fanfics, 🎨 Manhwa / Manga
   / Manhua, 🎬 Movies, 📺 Shows, each with its ₱ total. Fanfics, comics and shows group
@@ -246,6 +247,12 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Edit (rdForm/rdEdit: title, kind, pages / word count now / from–to, date, re-read,
   finished; amount worked out again, a ticked one stays ticked and moves the new amount)
   and Delete (asks to confirm; goes to Recently deleted as kind "rd").
+  Edit also has Type (re_k: switch book/fanfic/comic/movie/show; the form redraws for
+  it, rdEK), "Rename every log of this title" (fanfics, comics, shows) and Amount (₱,
+  own amount b.ovr; empty = from the rules). ⚙️ Reward rules has "🔄 Use these rules
+  on everything already logged" (rdRecalc, asks to confirm, saves the typed rules
+  first; skips own amounts; ticked logs stay ticked with their original move date,
+  rdPd/rdSet(b,on,dt)). Rule messages show inside the rules box (rdRN).
 - Delete buttons that ask "Tap to confirm" must be listed in the click handler's ask
   regex (d…|xd|rdd|trd), or the second tap never confirms.
   "🔁 This is a re-read" gives S.rdRe % of the reward (default 50); the same title can
