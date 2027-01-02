@@ -242,7 +242,9 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   (owner: "too much"): 🏷️ Type names; 📚 Reading, holding its own dropdowns 📖 Rewards by
   pages read (tiers, re-read %, rdr7), 📝 Fanfic sites, 🎨 Comic kinds; 🎬 Watching, holding
   ⏱️ Rewards by hours watched (tiers, re-watch %, rdr8), 📺 Show kinds & movie length,
-  📱 Short videos. Add/✕ of a rule keeps its dropdowns open. Each summary shows a short
+  📱 Short videos. Add/✕ of a rule keeps its dropdowns open. Every dropdown's contents
+  are indented with a faint left guide line (dd body), so sub-dropdowns sit inside.
+  Reading goals have no Target date / Target boxes in Edit goal (eg keeps old values). Each summary shows a short
   count/list (openA keys rdrules, rdr0–rdr6). rdr0 "🏷️ Type names": the six type labels are editable (S.rdTN[k], empty
   = usual name, emoji RDKI stays; rdKN(k) used by the log form and Edit's Type).
   The log form asks "📚 Reading / 🎬 Watching" first (rd_g; rdGrp: m/e/s = watching),
@@ -390,7 +392,7 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   year>" is a row AFTER "Done saving for this?" (Complete goal), shown until next year's goal
   exists. Tally tiles flow (rdsum, auto-fill 150px; tiles at 0 are hidden; Saved is a full
   row). The log form (rdf) is 2 columns on phones and 3 on iPad (≥700px), Title full width.
-  Default type names (RDKD, owner's): 📖 Book · 📝 Fanfic · 🎨 Comics · 🎬 Movie · 📺 Series
+  Default type names (RDKD, owner's): 📖 Novel · 📝 Fanfic · 🎨 Comics · 🎬 Movie · 📺 Series
   · 📱 Others (short videos).
 - Trial site: trial.html is made from index.html by `python3 make-trial.py` (no Firebase,
   every storage key prefixed "trial:", yellow "🧪 Trial site" banner). Run it after every
