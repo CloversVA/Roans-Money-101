@@ -193,8 +193,9 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   in that account's Expenses balance (acBal), listed as "📚 Not counted here …" in
   Accounts → Expenses. Any goal money kept outside GoTyme (BPI, MariBank) is taken out
   of the GoTyme balance (offGt) and noted on the goal's tab ("kept in MariBank").
-- Fhaye only: reading goal. A savings goal "Christmas book haul <year>" (g.rd, g.yr;
-  made once by S.rd1; old ones get a year once, S.rd3) for end-of-year book shopping,
+- Fhaye only: reading goal. A savings goal "<year> End of Year Book Haul" (year FIRST,
+  owner's naming; g.rd, g.yr; made once by S.rd1; old ones get a year once, S.rd3,
+  renamed once, S.rd4) for end-of-year book shopping,
   kept in Tonik. One goal per year: "📅 Duplicate for <next year>" on its tab makes the
   next year's goal (same base name, same rules). Each log goes to the goal of its
   date's year (rdGoalFor: latest goal with yr ≤ that year); Payments shows one "📚 Tonik"
@@ -230,8 +231,10 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   S.wtMl 120). Hour rules S.wtH (up to 2.5 hrs ₱30 · 2.5–6 ₱45 · 6–12 ₱60 · over 12
   ₱90), re-watch % S.wtRe and a watching monthly cap S.wtCap, separate from reading, all
   in ⚙️ Reward rules → 🎬 Watching (lengths editable). Logs store b.hrs (and b.mins).
-  Owner-agreed settings applied once (S.rd2): reading up to 200 ₱50 · 201–400 ₱100 ·
-  401–700 ₱150 · over 700 ₱200, 300 words/page, 8 pages/chapter, re-reads 50%, reading
+  Owner's reading rules (S.rd2, updated once by S.rd4): up to 200 ₱50 · 201–400 ₱100 ·
+  401–600 ₱150 · 601–800 ₱200 · 801–1000 ₱250 · over 1000 ₱500. The ⚙️ Reward rules box
+  sits between Edit goal and "Done saving for this?" at the bottom of the goal's tab.
+  Also: 300 words/page, 8 pages/chapter, re-reads 50%, reading
   cap ₱1,000; re-watches 25%, watching cap ₱300. Tally adds 🎬 Movies · 📺 Shows (episodes) · 🔁
   Re-watches; the heading reads "📚 Reading & watching · <year>".
   The list is split into sections (rdSections): 📖 Books, 📝 Fanfics, 🎨 Manhwa / Manga
