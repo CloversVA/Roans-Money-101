@@ -160,7 +160,8 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
 - Fhaye only: extra salary (above a pay's plan) goes to GoTyme and becomes Buffer
   savings (bufX: counted in bal0, svNet, gNetR, srows; not also a GoTyme "Extra salary"
   set-aside). Default S.exDef = "GoTyme" (one-time, S.m9); options read
-  "GoTyme → 🫧 Buffer savings". Books/Library savings lines use MariBank (S.m9, seeds).
+  "GoTyme → 🫧 Buffer savings". Books/Library savings lines are back in GoTyme (owner's
+  later request; S.m10 moves MariBank → GoTyme once; seeds use GoTyme).
   In Fhaye's profile, goal lines kept in an expenses account (MariBank) are savings: not
   in that account's Expenses balance (acBal), listed as "📚 Not counted here …" in
   Accounts → Expenses. Any goal money kept outside GoTyme (BPI, MariBank) is taken out
