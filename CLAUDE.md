@@ -221,8 +221,9 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   selected after logging (rdKL). Reading messages show above the form, then clear.
   Ongoing fanfics: type the fic's word count NOW from AO3 (b.wt); for a title already
   logged (rdLastW, any case) only the new words since the last log count (b.words =
-  now − last); a lower or equal count is refused with a message. "✅ The fic is
-  complete" (b.fin). Re-reads count the full word count. The Fanfics tally counts
+  now − last); a lower or equal count is refused with a message. The fanfic tick is
+  "🟢 Still ongoing (more chapters to come)" (owner's request): unticked = complete
+  (b.fin=1), ticked = ongoing; Edit shows the same tick (re_fin inverted for fanfics). Re-reads count the full word count. The Fanfics tally counts
   each fic once (distinct titles); words and ₱ add up every part.
   Watching (same goal, same Payments card "Reading & Watching reward"): "🎬 Movie" (one
   amount, S.wtM default ₱50) and "📺 Series / Anime / K-drama (episodes)" (kind b.ct,
@@ -280,7 +281,9 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   own kind's number (rdWp/rdCp/wtLen by b.ct, any case); a removed kind still shows on
   old logs. 🎬 Movie length stays one box.
   Books can be ⏸️ Paused (reading it again later) or 🚫 Didn't finish (DNF): the book
-  form's status picker (rd_st) + optional "Total pages" (rd_tp). Stored b.st "p"/"d",
+  form's status picker (rd_st) + "Total pages" (rd_tp), REQUIRED for Paused/DNF (owner: "not
+  optional"; filled from the title's last log if known; the stop page can't be past it; Edit
+  needs it too). Stored b.st "p"/"d",
   b.at (page reached), b.tp; b.pages = pages read in that log. Logging the same title
   again (▶️ Continue on its card prefills the title, rdPre) asks for the page you're on
   now; only the new pages count and a page ≤ the last stop is refused. A run of logs
