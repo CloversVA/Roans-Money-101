@@ -18,8 +18,13 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
     gets its own mini tick, even when it is the only one (shared, Borrowed, loans).
     Proof ("📎 Add proof" / "📎 Mae’s proof") is ALWAYS on the individual items,
     never on the group card, even for a single item, in every list (solo, pays you,
-    Shared Who owes who). Card bills (Maya, Shopee PayLater) are paid as one bill:
-    group tick only.
+    Shared Who owes who). Credit card bills (Maya, Shopee PayLater, credit cards) have
+    the group tick AND a mini tick per item (owner's later request): ticking an item
+    (S.cpi, key cik = "<bill month>|<card>|<item key>") takes it off the card's amount
+    and "Still to pay" and out of the expenses account (billOut); the card reads
+    "₱X paid · Pending", turns ✓ Paid when every item is ticked (sets S.paid), and
+    unticking one item of a paid bill leaves the others ticked. The group tick still
+    ticks/unticks the whole bill. Cash/debit "Paid when bought" stays without ticks.
   - Count later months when the user views them. Every list shows the items dated in
     the viewed period PLUS anything still unpaid from earlier months (owner's later
     request: carry unpaid over). Monthly views only (cryOn), from START on. Carried
@@ -45,6 +50,27 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   Maya, subscriptions) and Borrowed paybacks, and ticking them lowers it. Borrowed
   rows are tickable (paid back from expenses). Cash/debit spends are "Paid when bought"
   (no tick). Unticking restores everything.
+- Shopee PayLater first payment (plFirst): purchase date + 10 days; if that lands on
+  or before the 5th, the first payment is that month's 15th, otherwise the next month's
+  15th (Jan 2 → Jan 12 → Feb 15; Dec 24 → Jan 3 → Jan 15). The purchase date is stored
+  on every installment (x.pd) and shown: plan card "Bought Jan 2, 2027 · Feb – Apr 2027",
+  each month "· bought Jan 2, 2027", payment items "Installment · bought …". The plan's
+  Edit has "Purchase date"; changing it moves the first due date.
+- Shopee PayLater lists put the most recently added first (by id = when added): Expenses →
+  Bills plans (plGroups) and the PayLater bill's Items in Payments (payCards).
+- A PayLater month counts as paid (plPd) when its bill month is ticked (S.paid
+  "<month>|Shopee PayLater"), its item is ticked (S.cpi), or in Shared when everyone who
+  owes ticked it. Fully paid plans disappear from Expenses → Bills (owner: "just let them
+  disappear like on dashboard payments", no Completed section); unticking brings them
+  back. "₱X in installments" and "Next due" count unpaid months only. Paid months inside a
+  plan's Installments dropdown are green (li.done: tint, "✓ Paid", struck name).
+- Subscriptions have no "Skip months" option (owner removed it); old skipped months
+  (s[4]) are ignored and count again. Only "Stop from <month>" / "Resume" stays (s[5]).
+- Categories: every expense type keeps the category picked when adding (cash/debit,
+  credit card, Shopee PayLater x.cat, Borrowed), and every edit form has a Category
+  (catSel): spends, PayLater plans (all months) and single PayLater items, Borrowed.
+  Subscriptions are always the "Subscription" category (owner's later request): no
+  Category box when adding or editing one. Old PayLater without one fall back to Shopping.
 - Installments: Edit and Delete only on the plan (main transaction). Monthly rows
   only get Open (in Transactions: "View plan").
 - Shared savings never create a payment or anything owed (including starting
@@ -100,6 +126,12 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   accounts) → shared loans → "<other> pays you". Same in
   the Shared profile's Who owes who (shared loans after expenses). A solo loan is
   in a dropdown even when alone.
+- Transactions → "🗑️ Recently deleted" (last tab, all three profiles): every deleted
+  transaction (expense, Shopee PayLater plan or month, loan with its payments,
+  subscription, savings deposit/withdrawal, Borrowed, income, family) is saved first in
+  S.trash (trash(), kept 30 days). "Edit & restore" opens a form (name, amount, date /
+  day / purchase date, category) and "♻️ Restore" puts it back with the edits (PayLater
+  and loans rebuild their months; paid ticks kept). "Delete forever" asks to confirm.
 - Transactions: completed expenses stay in place (no "Completed" section). Income:
   upcoming on top, received at the bottom of the section, green like paid items.
 - Accounts → "✏️ Manage accounts" starts with "Income, Expenses and Savings" (Edit:
@@ -155,11 +187,43 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
 - Fhaye only: extra salary (above a pay's plan) goes to GoTyme and becomes Buffer
   savings (bufX: counted in bal0, svNet, gNetR, srows; not also a GoTyme "Extra salary"
   set-aside). Default S.exDef = "GoTyme" (one-time, S.m9); options read
-  "GoTyme → 🫧 Buffer savings". Books/Library savings lines use MariBank (S.m9, seeds).
+  "GoTyme → 🫧 Buffer savings". Books/Library savings lines are back in GoTyme (owner's
+  later request; S.m10 moves MariBank → GoTyme once; seeds use GoTyme).
   In Fhaye's profile, goal lines kept in an expenses account (MariBank) are savings: not
   in that account's Expenses balance (acBal), listed as "📚 Not counted here …" in
   Accounts → Expenses. Any goal money kept outside GoTyme (BPI, MariBank) is taken out
   of the GoTyme balance (offGt) and noted on the goal's tab ("kept in MariBank").
+- Fhaye only: reading goal. A savings goal "Christmas book haul" (g.rd, made once by
+  S.rd1) for end-of-year book shopping, kept in Tonik. On its goal tab, "📚 Reading · <year>"
+  tallies books, pages and money saved per year (no target) and has "📖 Finished it"
+  (title, pages, date → S.books). Reward by page rules (S.rdR, default ≤500 ₱100, over
+  500 ₱200): "⚙️ Reward rules" dropdown lists "Up to N pages → ₱X" rows plus a final
+  "Over N pages" row; "＋ Add a rule", ✕ and "Save rules". Each book stores its amount
+  when logged (b.amt), so rule changes never change books already logged.
+  Fanfics (AO3): the log form picks "📖 Book (pages)" or "📝 Fanfic · AO3 (words)";
+  words → pages at S.rdW words a page (default 300) and use the same page rules.
+  A live line under the form (rdHint) shows "📝 92,000 words ≈ 307 pages → ₱100" while
+  typing; the box's placeholder reads "Word count (from AO3)" for fanfics.
+  Comics: "🎨 Manhwa / Manga / Manhua (chapters)" with which kind (b.ct), From chapter
+  and To chapter (b.ch, b.chs); chapters → pages at S.rdC pages a chapter (default 20,
+  in Reward rules). For a title already logged, From chapter fills in last + 1 (rdLast,
+  same title any case; the first spelling is reused). "✅ Finished the series" (b.fin).
+  The tally adds "🎨 Comic series · N chapters · ₱X". The last chosen type stays
+  selected after logging (rdKL). Reading messages show above the form, then clear.
+  Ongoing fanfics: type the fic's word count NOW from AO3 (b.wt); for a title already
+  logged (rdLastW, any case) only the new words since the last log count (b.words =
+  now − last); a lower or equal count is refused with a message. "✅ The fic is
+  complete" (b.fin). Re-reads count the full word count. The Fanfics tally counts
+  each fic once (distinct titles); words and ₱ add up every part.
+  "🔁 This is a re-read" gives S.rdRe % of the reward (default 50); the same title can
+  be logged again for each re-read. Optional monthly cap S.rdCap (₱, empty = none):
+  a log that goes over it saves only what's left, or ₱0 ("🧢 Over this month’s cap";
+  kept visible with data-k0, not in Payments). All three are set in ⚙️ Reward rules.
+  The tally splits 📖 Books · 📝 Fanfics · 🔁 Re-reads (count, pages/words, ₱). It
+  counts in the Wants budget in the month finished (spent, stR T.w) and shows in Payments
+  as "📚 Tonik · Reading reward" (rdCard, group tick + mini ticks, carried if unpaid).
+  Ticking moves it from the expenses account (shAcc) into the goal (mv + sv with rd);
+  not counted as Saved in Left over (no double count), not GoTyme money (offGt).
 - Shared goals: starting balance per person (Add goal and Edit goal: Fhaye’s /
   Mae’s), saved as one o:1 entry by "each" with sp [F,M] (setStartSh). Old ones
   without an owner count half each.
