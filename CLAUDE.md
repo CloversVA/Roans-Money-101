@@ -202,6 +202,8 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   when logged (b.amt), so rule changes never change books already logged.
   Fanfics (AO3): the log form picks "📖 Book (pages)" or "📝 Fanfic · AO3 (words)";
   words → pages at S.rdW words a page (default 300) and use the same page rules.
+  A live line under the form (rdHint) shows "📝 92,000 words ≈ 307 pages → ₱100" while
+  typing; the box's placeholder reads "Word count (from AO3)" for fanfics.
   "🔁 This is a re-read" gives S.rdRe % of the reward (default 50); the same title can
   be logged again for each re-read. Optional monthly cap S.rdCap (₱, empty = none):
   a log that goes over it saves only what's left, or ₱0 ("🧢 Over this month’s cap";
