@@ -419,6 +419,24 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   every storage key prefixed "trial:", yellow "🧪 Trial site" banner). Run it after every
   change and commit both.
 
+- Reading goal, owner's later requests:
+  - Novels: the "📖 Books" section, "Books finished" tile, card/row tag and "Novels paused
+    last year" all say Novel(s) (rdTag "Novel"; short videos tag "Others").
+  - Novel series: "📚 Part of a series" tick (rd_sr) shows "Series name" (rd_sn) and
+    "Volume / book #" (rd_sv), stored b.ser / b.vol, shown as "📚 Stormlight #2" (rdSer). The
+    next volume fills in from the series' last one (rdSerLast, any case) unless typed. Edit
+    has Series / Volume.
+  - Fanfic box placeholder is just "Word count now" (no site name); hints don't name AO3.
+  - Fanfic pause / DNF (owner gives total words + current chapter): the status picker
+    (rd_st) shows for fanfics too; Paused/DNF asks "Total word count" (rd_p), "Chapter
+    you’re on" (rd_fc) and "Chapters posted" (rd_tp, filled from the last log). Words read =
+    round(total × chapter ÷ chapters) (rdPos; b.st, b.at = chapter, b.tp = chapters, b.wt =
+    total). Only words past the last position count (rdLastW uses rdPos). Runs are paid as
+    one read like books (rdRunFix/rdOpen/rdBkL/rdLastTp take a kind, "f"). Paused fics go to
+    "⏸️ Paused · pick up again" with ▶️ Continue (rdcn "f|title"); DNF fics stay in Fanfics
+    as "🚫 Didn’t finish at ch 5 of 20 · 15,000 words read". Edit has Status / Chapter /
+    Chapters posted. rdPaused counts paused novels and fics.
+
 ## Checking changes
 Load the page headless (Playwright, Firebase blocked) and click through every tab
 in all three profiles; there must be no console errors.
