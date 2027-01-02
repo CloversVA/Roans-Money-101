@@ -210,6 +210,11 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   same title any case; the first spelling is reused). "✅ Finished the series" (b.fin).
   The tally adds "🎨 Comic series · N chapters · ₱X". The last chosen type stays
   selected after logging (rdKL). Reading messages show above the form, then clear.
+  Ongoing fanfics: type the fic's word count NOW from AO3 (b.wt); for a title already
+  logged (rdLastW, any case) only the new words since the last log count (b.words =
+  now − last); a lower or equal count is refused with a message. "✅ The fic is
+  complete" (b.fin). Re-reads count the full word count. The Fanfics tally counts
+  each fic once (distinct titles); words and ₱ add up every part.
   "🔁 This is a re-read" gives S.rdRe % of the reward (default 50); the same title can
   be logged again for each re-read. Optional monthly cap S.rdCap (₱, empty = none):
   a log that goes over it saves only what's left, or ₱0 ("🧢 Over this month’s cap";
