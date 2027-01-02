@@ -293,7 +293,8 @@ Accounts, Who owes who, pending lists. Don't wait to be asked twice.
   as "· ⏩ 2x". Hidden for movies and every other show kind. Show kind "Vertical drama" 1.5 min an
   episode (in WTK defaults; S.rd8 adds it once to a saved S.wtKL).
   📱 Short videos · TikTok (kind "s"): the owner types the day's minutes from the iPad's
-  Screen Time (title defaults to "TikTok"); hours = minutes ÷ 60, reward = watching hour
+  Screen Time (title box just says "Title"; empty still saves as "TikTok"; no re-watch
+  tick for short videos, in the log form or Edit); hours = minutes ÷ 60, reward = watching hour
   rules × S.wtSv % (default 50, "📱 Short videos get (% of the watching reward)" in the
   rules). Own section "📱 Short videos" (plain rows) and a tally tile (hours · days · ₱).
   Rewards are an expense everywhere: category "Reading & Watching" (RDCAT, rdEnt(m)) in
